@@ -1,1 +1,60 @@
-sad
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Flajin</title>
+
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='dist/output.css') }}">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="border-b bg-white">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-blue-600">Flajin</h1>
+      <nav class="space-x-4 text-sm">
+        <a href="#" class="hover:text-blue-600">Home</a>
+        <a href="#" class="hover:text-blue-600">Docs</a>
+        <a href="#" class="hover:text-blue-600">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="max-w-5xl mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold mb-4">
+      Static Site Generator
+      <span class="text-blue-600">Flask + Jinja</span>
+    </h2>
+
+    <p class="text-lg text-gray-600 mb-8">
+      Build website seperti Notion, cepat, simple, dan tanpa JavaScript berat.
+    </p>
+
+    <div class="flex gap-4">
+      <a
+        href="#"
+        class="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
+      >
+        Get Started
+      </a>
+
+      <a
+        href="#"
+        class="px-6 py-3 border rounded-lg hover:bg-gray-100 transition"
+      >
+        GitHub
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t bg-white">
+    <div class="max-w-5xl mx-auto px-6 py-6 text-sm text-gray-500">
+      © {{ year or 2025 }} Flajin — Built with Flask & Jinja
+    </div>
+  </footer>
+
+</body>
+</html>
